@@ -1,0 +1,5 @@
+[settings]
+npm.package_manager = "npm"
+
+[tools]
+"npm:renovate" = "43.220.0"
